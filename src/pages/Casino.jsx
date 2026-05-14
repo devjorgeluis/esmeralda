@@ -636,7 +636,7 @@ const Casino = () => {
           )}
 
           <div className="col-12" id="games_container">
-            {selectedProvider || isExplicitSingleCategoryView ? (
+            {selectedProvider || isSingleCategoryView ? (
               <>
                 {
                   games.length > 0 &&
@@ -663,7 +663,7 @@ const Casino = () => {
                     )
                   )
                 }
-
+pppppppppppppppppppppppp
                 {(isExplicitSingleCategoryView || selectedProvider) &&
                   games.length > 0 && (
                     <div className="text-center">
@@ -702,7 +702,7 @@ const Casino = () => {
                         )
                       )
                     }
-
+ssssssssssssssssssssss
                     {games.length > 0 && (
                       <div className="text-center">
                         <button className="load-more" onClick={loadMoreGames}>

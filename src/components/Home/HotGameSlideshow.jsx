@@ -1,12 +1,14 @@
 import { useContext, useCallback, useRef, useEffect, useState } from "react";
+import { useNavigate } from "react-router-dom";
 import { AppContext } from "../../AppContext";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
 
-const HotGameSlideshow = ({ games, name, title, length, onGameClick, loadMoreContent }) => {
+const HotGameSlideshow = ({ games, name, title, length, onGameClick, loadMoreContent, link }) => {
     const { contextData } = useContext(AppContext);
+    const navigate = useNavigate();
     const swiperRef = useRef(null);
     const prevRef = useRef(null);
     const nextRef = useRef(null);
@@ -72,6 +74,7 @@ const HotGameSlideshow = ({ games, name, title, length, onGameClick, loadMoreCon
             <div className="section team-section wow fadeIn d-flex align-items-center justify-content-between mt-5" data-wow-delay="0.3s">
                 <h3 className="text-left mt-0 mb-0 h1 category-title">{title}</h3>
                 {
+                    link ? <div className="load-more" onClick={() => navigate(link)}>Ver todos</div> : 
                     loadMoreContent && <div className="load-more" onClick={loadMoreContent}>Ver todos</div>
                 }
             </div>
