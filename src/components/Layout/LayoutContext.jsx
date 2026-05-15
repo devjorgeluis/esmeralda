@@ -10,7 +10,6 @@ export const LayoutContext = createContext({
     handleLoginClick: () => { },
     handleLogoutClick: () => { },
     handleChangePasswordClick: () => { },
-    refreshBalance: () => { },
     setShowFullDivLoading: () => { },
     isSidebarExpanded: true,
     toggleSidebar: () => { },

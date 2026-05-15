@@ -81,11 +81,6 @@ body {
     margin-right: -3px
 }
 
-#sidenav-promo-banner {
-    bottom: 0;
-    position: absolute
-}
-
 #navbarSupportMenuSupport {
     display: none
 }
@@ -124,8 +119,8 @@ body {
 }
 
 #MainNavBar .navbar-nav a span {
-    margin-left: 6px;
-    font-size: .8rem
+    font-size: 15px;
+    opacity: 0.8;
 }
 
 .own-limits-footer {
@@ -139,8 +134,7 @@ body {
 }
 
 #OwnBalanceTop i {
-    color: lightgreen;
-    font-size: .9rem
+    font-size: 15px
 }
 
 #sidemenu_global_ul a img {
@@ -201,11 +195,12 @@ body {
 }
 
 .navbar {
-    height: 53px
+    height: 51px;
+    font-family: Metropolis, sans-serif;
 }
 
 #MainNavBar .navbar-nav {
-    color: #fff
+    color: #fff;
 }
 
 .about-page .top-nav-collapse {
@@ -280,11 +275,11 @@ label[for="RegisterPassportTypeOther"],
 }
 
 .double-nav a.active {
-    color: #faa
+    color: #fff
 }
 
 .navbar.scrolling-navbar {
-    border-bottom: 1px solid #455157
+    border-bottom: 1px solid white;
 }
 
 .top-nav-collapse {
@@ -436,8 +431,8 @@ label[for="RegisterPassportTypeOther"],
 
 #sidemenu_global_ul li a,
 #sidemenu_global_ul li a i {
-    color: #fff !important;
-    font-family: 'metropolisextra_light' !important
+    color: rgb(204, 204, 204);
+    font-family: 'Roboto Condensed';
 }
 
 .white-skin .side-nav .sidenav-bg.mask-strong:after,
@@ -668,10 +663,6 @@ label[for="RegisterPassportTypeOther"],
 
 .navbar .support-nav .dropdown-menu {
     width: 19rem !important
-}
-
-.navbar.scrolling-navbar {
-    border-bottom: 1px solid #455157
 }
 
 #main-logo-top {
@@ -932,10 +923,6 @@ label[for="RegisterPassportTypeOther"],
     min-width: 100px !important;
     font-weight: 400;
     position: relative
-}
-
-.own-username {
-    font-weight: 400
 }
 
 .white-skin .navbar {
@@ -1216,10 +1203,6 @@ label[for="ForgetUserPassPhone"].active {
     #ButtonRegister {
         visibility: hidden
     }
-
-    .about-page .navbar:not(.top-nav-collapse) {
-        background: 0, 0
-    }
 }
 
 @media (max-width:992px) {
@@ -1227,6 +1210,10 @@ label[for="ForgetUserPassPhone"].active {
         padding-right: 5px;
         padding-left: 5px
     }
+    .navbar:not(.top-nav-collapse) {
+        background-color: rgb(27, 27, 27) !important
+    }
+
 }
 
 @media (max-width:1440px) {

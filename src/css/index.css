@@ -1,3 +1,9 @@
+:root {
+    --bg-color: #000;
+    --primary-color: #d69335;
+    --secondary-color: #fff;
+}
+
 #main-logo-top {
     padding-top: 1px;
     max-height: 40px;
@@ -44,9 +50,6 @@
     color: #fff;
     font-weight: 700;
 }
-.double-nav a.active {
-    color: #fedf00;
-}
 .games-categories-link, .category-title {
     color: #000000;
 }
@@ -54,10 +57,10 @@
     margin-top: 0;
 }
 .navbar:not(.top-nav-collapse) {
-    background: linear-gradient(40deg,#052c31,#00bcd4)!important;
+    background: rgb(0, 0, 0);
 }
 .games-categories-link, .category-title {
-    color: #000000;
+    color: var(--bg-color);
     font-weight: 700;
     text-transform: uppercase;
 }

@@ -56,8 +56,6 @@ const Layout = () => {
                 setSupportEmail(contextData.session.support_email || "");
                 setSupportParent(contextData.session.support_parent || "");
             }
-
-            refreshBalance();
         }
         getStatus();
     }, [contextData.session]);
@@ -86,19 +84,6 @@ const Layout = () => {
             document.body.classList.remove("white-skin");
         }
     }, [isHomePage]);
-
-    const refreshBalance = (callback) => {
-        setUserBalance(0);
-        callApi(contextData, "GET", "/get-user-balance", (result) => {
-            callbackRefreshBalance(result);
-            if (callback) callback();
-        }, null);
-    };
-
-    const callbackRefreshBalance = (result) => {
-        const parsed = result && result.balance ? parseFloat(result.balance) : 0;
-        setUserBalance(Number.isFinite(parsed) ? parsed : 0);
-    };
 
     const getStatus = () => {
         callApi(contextData, "GET", "/get-status", callbackGetStatus, null);
@@ -175,7 +160,6 @@ const Layout = () => {
         supportTelegram,
         supportEmail,
         handleLogoutClick,
-        refreshBalance,
         isSidebarExpanded,
         toggleSidebar,
         openSupportModal
@@ -222,7 +206,6 @@ const Layout = () => {
                             handleMyProfileTransactionClick={handleMyProfileTransactionClick}
                             supportParent={supportParent}
                             openSupportModal={openSupportModal}
-                            refreshBalance={refreshBalance}
                         />
                     }
                     {/* Sidebar is rendered inside Header; no duplicate here. */}
@@ -237,6 +220,22 @@ const Layout = () => {
                         supportParentOnly={supportParentOnly}
                         supportParent={supportParent}
                     />
+
+                    <div
+                        style={{
+                            position: "fixed",
+                            top: "0px",
+                            right: "10px",
+                            background: "rgba(0, 0, 0, 0.6)",
+                            color: "white",
+                            fontSize: "12px",
+                            padding: "2px 6px",
+                            borderRadius: "4px",
+                            zIndex: 9999,
+                        }}
+                    >
+                        v1.7
+                    </div>
                 </>
             </NavigationContext.Provider>
         </LayoutContext.Provider>
