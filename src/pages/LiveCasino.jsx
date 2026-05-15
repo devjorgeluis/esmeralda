@@ -3,6 +3,7 @@ import { useLocation, useOutletContext, useNavigate } from "react-router-dom";
 import { AppContext } from "../AppContext";
 import { NavigationContext } from "../components/Layout/NavigationContext";
 import { callApi } from "../utils/Utils";
+import LiveCasinoSlideshow from "../components/LiveCasino/Slideshow";
 import LiveGameCard from "/src/components/LiveGameCard";
 import GameModal from "../components/Modal/GameModal";
 import ProviderContainer from "../components/ProviderContainer";
@@ -409,13 +410,9 @@ const LiveCasino = () => {
         />
       ) : (
         <>
-          <main id="main" className="casino live-casino">
-            {
-              !isMobile &&
-              <div className="col-12 px-0 text-center" id="banner_container">
-                <img src={ImgBg} />
-              </div>
-            }
+          <main id="main" className="home casino live-casino">
+            <LiveCasinoSlideshow />
+
             <div className="col-12 cat-list px-0" id="games_categories">
               <div className="col-12 cat-list px-0" id="games_actions">
                 <SearchInput

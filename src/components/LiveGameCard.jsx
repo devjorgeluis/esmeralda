@@ -24,7 +24,7 @@ const LiveGameCard = (props) => {
     };
 
     return (
-        <div className="col-8 offset-2 col-sm-3 offset-sm-0 my-2 mt-sm-0 view overlay zoom game-item" onClick={handleGameClick}>
+        <div className="view overlay zoom game-item" onClick={handleGameClick}>
             <img src={props.imageSrc} className="img-fluid z-depth-1" title={props.title}></img>
             <div className="footer-name">{props.title}</div>
             <div className="mask flex-center waves-effect waves-light">

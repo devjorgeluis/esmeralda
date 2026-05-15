@@ -452,7 +452,8 @@ label[for="RegisterPassportTypeOther"],
 
 .fixed-sn main,
 .hidden-sn main {
-    padding-top: 51px
+    padding-top: 51px;
+    padding-bottom: 15px;
 }
 
 .collapsible-level-2 {

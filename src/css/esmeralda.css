@@ -794,7 +794,6 @@ section .swiper-button-prev i, section .swiper-button-next i {
 }
 
 .swiper-pagination-bullet.swiper-pagination-bullet-active {
-    background: #EA1417;
     opacity: 1;
 }
 

@@ -114,10 +114,7 @@
 .blog-item .btn{
     margin-top: 1rem;
 }
-.swiper-pagination {
-  top:-30px !important; 
-  position: relative !important;
-}
+
 .swiper-pagination-bullet{
     height: 0.5rem;
     width: 0.5rem;
@@ -130,9 +127,30 @@
 }
 
 .swiper-pagination-bullet-active{
-    width: 3rem;
-    background: #EA1417;
+    width: 30px;
+    height: 3px;
+    background-color: #fff;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
 }
+
 .swiper-pagination-bullets .swiper-pagination-bullet {
-    margin: 0 4px;
+    box-sizing: content-box;
+    flex: 0 1 auto;
+    width: 30px;
+    height: 3px;
+    padding: 0;
+    margin-right: 3px;
+    margin-left: 3px;
+    text-indent: -999px;
+    cursor: pointer;
+    background-color: #fff;
+    background-clip: padding-box;
+    border: 0;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    opacity: .5;
+    transition: opacity .6s ease;
+    border-radius: 0;
+    display: inline-block;
 }

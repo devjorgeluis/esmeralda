@@ -181,16 +181,6 @@
     padding: 10px 0;
 }
 
-.live-casino #games_container {
-    padding-top: .3rem !important;
-    padding-left: 0 !important;
-    padding-right: 0 !important;
-    display: flex;
-    -ms-flex-wrap: wrap;
-    flex-wrap: wrap;
-    min-height: auto;
-}
-
 #banner_container img {
     width: 100vw
 }
@@ -204,6 +194,16 @@
     box-shadow: 0 2px 4px #0000001a;
     display: flex;
     flex-direction: column;
+}
+
+.casino.live-casino .view {
+    flex: 1 1 calc(20% - 10px);
+    max-width: calc(20% - 10px);
+}
+
+.casino.live-casino #games_container .view img {
+    aspect-ratio: auto;
+    height: -webkit-fill-available;
 }
 
 .preloader-wrapper .spinner-green,.preloader-wrapper .spinner-green-only {
