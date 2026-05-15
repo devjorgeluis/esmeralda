@@ -214,12 +214,6 @@
     margin-top: -30px
 }
 
-.zoom:hover img {
-    transform: scale(1.2);
-    opacity: .5!important;
-    background-color: #fff!important
-}
-
 .preloader-wrapper .spinner-green,.preloader-wrapper .spinner-green-only {
     border-color: #ff7777!important
 }

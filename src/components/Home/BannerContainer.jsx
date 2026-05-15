@@ -12,9 +12,9 @@ const BannerContainer = ({ isSlotsOnly }) => {
             {
                 !isSlotsOnlyMode &&
                 <>
-                    <section id="double-lobby" data-section="livecasino" className="double-lobby col-12">
-                        <div className="section team-section wow fadeIn" data-wow-delay="0.3s">
-                            <h2 className="text-left mt-5 mb-4 h1 category-title ">Nuestra selección para tí</h2>
+                    <section id="double-lobby" className="double-lobby col-12">
+                        <div className="section team-section">
+                            <h1 className="text-left mt-5 mb-4 h1 category-title ">Nuestra selección para tí</h1>
                         </div>
                         <div className="row">
                             <div className="col-md-6 mb-4">
@@ -46,7 +46,7 @@ const BannerContainer = ({ isSlotsOnly }) => {
                     </section>
                     <section id="sports-lobby" data-section="sports" className="sports-lobby col-12 order-2">
                         <div className="section team-section wow fadeIn" data-wow-delay="0.3s">
-                            <h2 className="text-left mt-5 mb-4 h1 category-title ">Deportivas</h2>
+                            <h2 className="text-left mt-5 mb-4 h1 category-title ">Apuestas deportivas</h2>
                         </div>
                         <div className="row" onClick={() => navigate("/sports")}>
                             <div className="col-lg-12 col-md-12 mb-12">
