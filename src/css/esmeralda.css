@@ -631,11 +631,10 @@ a {
 }
 
 .game-iframe-view_gameIframeWrapper.game-iframe-view_sportbook {
-    height: 100vh !important;
+    height: calc(100vh - 50px) !important;
     min-height: 100%;
     max-width: 100%;
-    height: 100%;
-    margin-top: 53px;
+    margin-top: 50px;
 }
 
 @media(max-width: 992px) {
@@ -652,7 +651,7 @@ a {
 
 .game-iframe-view_gameIframe {
     width: 100%;
-    height: 100%;
+    height: calc(100% - 7px);
     z-index: 0
 }
 
@@ -833,6 +832,11 @@ section .swiper-button-prev i, section .swiper-button-next i {
     object-fit: cover;
 }
 
+@media (max-width: 575px) {
+    .top-game-item {
+        width: 100%;
+    }
+}
 
 .modal-header2, .modal-header2 {
     margin-left: 5% !important;

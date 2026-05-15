@@ -104,7 +104,7 @@ const HotGameSlideshow = ({ games, name, title, length, onGameClick, loadMoreCon
                     spaceBetween={20}
                     slidesPerView={5.5}
                     breakpoints={{
-                        320: { slidesPerView: 3.3, spaceBetween: 20 },
+                        320: { slidesPerView: 2.7, spaceBetween: 20 },
                         768: { slidesPerView: 4.5, spaceBetween: 30 },
                         1200: { slidesPerView: length ? 7.5 : 5.5, spaceBetween: 40 },
                     }}

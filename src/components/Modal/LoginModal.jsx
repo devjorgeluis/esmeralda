@@ -124,7 +124,7 @@ const LoginModal = ({ isOpen, onClose, onLoginSuccess }) => {
                                     />
                                 </div>
                                 <br />
-                                <div className="d-flex my-3">
+                                <div className="d-flex mb-3">
                                     <button
                                         type="button"
                                         className="btn p-2 mx-2"
@@ -143,7 +143,7 @@ const LoginModal = ({ isOpen, onClose, onLoginSuccess }) => {
                                     </button>
                                 </div>
                                 {errorMsg && (
-                                    <div className="_message-error_12de7_43">
+                                    <div role="alert" className="alert alert-danger">
                                         {errorMsg}
                                     </div>
                                 )}

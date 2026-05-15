@@ -49,12 +49,12 @@ const Footer = ({ isSlotsOnly }) => {
 
                         {menuItems.map((menu, index) => (
                             <p key={index}>
-                                <span
+                                <a
                                     className="side-menu-nav-link"
                                     onClick={() => navigate(menu.href)}
                                 >
                                     {menu.name}
-                                </span>
+                                </a>
                             </p>
                         ))}
                     </div>

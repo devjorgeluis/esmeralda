@@ -31,48 +31,6 @@ body {
     font-family: "Roboto Condensed"
 }
 
-::-webkit-scrollbar {
-    width: 5px;
-    height: 5px
-}
-
-::-webkit-scrollbar-button {
-    width: 15px;
-    height: 15px
-}
-
-::-webkit-scrollbar-thumb {
-    background: #909090;
-    border: 0 none #ffffff;
-    border-radius: 50px
-}
-
-::-webkit-scrollbar-thumb:hover {
-    background: #909090
-}
-
-::-webkit-scrollbar-thumb:active {
-    background: #757575
-}
-
-::-webkit-scrollbar-track {
-    background: #cfcfcf;
-    border: 0 none #ffffff;
-    border-radius: 50px
-}
-
-::-webkit-scrollbar-track:hover {
-    background: #b0b0b0
-}
-
-::-webkit-scrollbar-track:active {
-    background: #b0b0b0
-}
-
-::-webkit-scrollbar-corner {
-    background: transparent
-}
-
 .maintenance-text {
     font-size: 12px;
     color: #ddd;

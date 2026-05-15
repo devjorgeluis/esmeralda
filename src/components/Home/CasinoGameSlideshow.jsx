@@ -6,7 +6,7 @@ import { Navigation } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
 
-const CasinoGameSlideshow = ({ games, name, title, onGameClick, link }) => {
+const CasinoGameSlideshow = ({ games, name, title, onGameClick, loadMoreContent, link }) => {
     const { contextData } = useContext(AppContext);
     const navigate = useNavigate();
     const swiperRef = useRef(null);
@@ -87,7 +87,8 @@ const CasinoGameSlideshow = ({ games, name, title, onGameClick, link }) => {
                     {title}
                 </h3>
                 {
-                    link && <div className="load-more" onClick={() => navigate(link)}>Ver todos</div>
+                    link ? <div className="load-more" onClick={() => navigate(link)}>Ver todos</div> : 
+                    loadMoreContent && <div className="load-more" onClick={loadMoreContent}>Ver todos</div>
                 }
             </div>
             <div className="swiper-container swiper-livecasino swiper-initialized swiper-horizontal">
@@ -118,7 +119,7 @@ const CasinoGameSlideshow = ({ games, name, title, onGameClick, link }) => {
                     onSlideChange={handleSlideChange}
                     onInit={(swiper) => handleSlideChange(swiper)}
                     breakpoints={{
-                        320: { slidesPerView: 3.3, spaceBetween: 20 },
+                        320: { slidesPerView: 2.7, spaceBetween: 20 },
                         768: { slidesPerView: 4.5, spaceBetween: 30 },
                         1400: { slidesPerView: 5.5, spaceBetween: 40 },
                     }}

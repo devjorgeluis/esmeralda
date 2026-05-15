@@ -28,26 +28,18 @@
     display: none
 }
 
-#current_container {
-    height: calc(100vh - 52px);
-    text-align: -webkit-center;
-    padding-left: 0;
-    padding-right: 0;
-    overflow-y: auto
-}
-
 #current_container iframe {
     text-align: center;
     width: 100%;
-    min-height: calc(100vh - 52px);
+    min-height: calc(100vh - 66px);
     border: 0
 }
 
-#current_container object {
+/* #current_container object {
     height: calc(100vh - 52px);
     width: calc(calc(100vh - 52px) * 1.33);
     border: 0
-}
+} */
 
 #current_container div:only-of-type {
     min-width: 99vw
@@ -265,14 +257,6 @@ section .swiper-slide {
     position: relative
 }
 
-@media screen and (max-width:640px) {
-
-    .swiper-button-next,
-    .swiper-button-prev {
-        display: none !important
-    }
-}
-
 @media (min-width:360px) {
     .title-action {
         font-size: 1rem !important
@@ -355,5 +339,11 @@ section .swiper-slide {
 
     #ButtonRegister {
         visibility: visible
+    }
+}
+
+@media (max-width:992px) {
+    .swiper-wrapper {
+        padding: 20px 0;
     }
 }
