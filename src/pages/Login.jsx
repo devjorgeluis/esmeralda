@@ -25,7 +25,7 @@ const Login = () => {
         const body = {
             username: username,
             password: password,
-            site_label: "main",
+            site_label: "casinotiger",
         };
 
         callApi(
