@@ -114,7 +114,7 @@ const Header = ({
                     <a className="button-collapse"><i className="fas fa-bars"></i></a>
                 </div>
                 <div className="float-left d-none d-lg-block h-100">
-                    <div className="float-left">
+                    <div className="float-left" onClick={() => navigate("/")}>
                         <img src={ImgLogo} width="100%" style={{ maxWidth: "170px", maxHeight: "45px", marginTop: "3px", opacity: 0.8 }} />
                     </div>
 

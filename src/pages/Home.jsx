@@ -185,7 +185,7 @@ const Home = () => {
                 )}
               {topCasino.length > 0 &&
                 isSlotsOnly === "false" && (
-                  <HotGameSlideshow
+                  <CasinoGameSlideshow
                     games={topCasino}
                     name="casino"
                     title="Casino"
@@ -201,7 +201,7 @@ const Home = () => {
                 )}
               {topLiveCasino.length > 0 &&
                 isSlotsOnly === "false" && (
-                  <HotGameSlideshow
+                  <CasinoGameSlideshow
                     games={topLiveCasino}
                     name="liveCasino"
                     title="Casino en Vivo"

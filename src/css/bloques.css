@@ -45,9 +45,6 @@
 .blog-slider{
     position: relative;
     padding-bottom: 4rem;
-    overflow: hidden; border: 1PX solid var(--main); padding: 30px;
-	box-shadow: inset 0px 0px 25px var(--main); 
-	padding: 0px 30px 60px 30px;
 }
 
 .blog-item{

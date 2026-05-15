@@ -341,7 +341,7 @@ section .swiper-slide {
     }
 
     .category-title {
-        font-size: calc(1.375rem + 1.5vw)
+        font-size: 2.5rem
     }
 
     .title-action {

@@ -724,8 +724,9 @@ a {
 }
 
 .hot-slide img {
-    height: 364px !important;
+    height: 350px !important;
     object-fit: cover;
+    border-radius: 10px;
 }
 
 @media (max-width: 575px) {
@@ -742,10 +743,6 @@ section .swiper-container {
     list-style: none;
     padding: 0;
     z-index: 1;
-}
-
-section .swiper-container.blog-slider {
-    padding: 0px 30px 0 30px; 
 }
 
 section .swiper-button-prev, section .swiper-container-rtl .swiper-button-next {
@@ -769,7 +766,14 @@ section .swiper-button-prev, section .swiper-button-next {
     display: flex;
     align-items: center;
     justify-content: center;
+    font-weight: bold;
     color: var(--swiper-navigation-color, var(--swiper-theme-color));
+}
+
+section .swiper-button-prev i, section .swiper-button-next i {
+    font-size: 40px;
+    color: #007aff;
+    padding: 15px;
 }
 
 .casino section .swiper-button-prev, .casino section .swiper-button-next {
@@ -796,7 +800,6 @@ section .swiper-button-prev, section .swiper-button-next {
 
 .load-more {
     padding: 8px 15px;
-    margin: 10px;
     cursor: pointer;
     text-align: center;
     background-image: linear-gradient(#333, #111);
@@ -813,4 +816,19 @@ section .swiper-button-prev, section .swiper-button-next {
 .load-more:hover {
     background-image: none;
     background-color: #767272;
+}
+
+.top-game-item {
+    flex: 0 0 auto;
+    width: 200px;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.top-game-item img {
+    width: 100%;
+    border-radius: 10px;
+    transition: transform .3s ease;
+    aspect-ratio: 1;
+    object-fit: cover;
 }

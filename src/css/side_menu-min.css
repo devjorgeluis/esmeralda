@@ -1306,3 +1306,9 @@ label[for="ForgetUserPassPhone"].active {
         padding: 0 1rem !important
     }
 }
+
+@media (min-width: 1400px) {
+    .container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+        max-width: 1320px;
+    }
+}
