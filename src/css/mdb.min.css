@@ -1670,10 +1670,6 @@ ul.stepper li.warning a .circle {
   background-color: #3f729b !important
 }
 
-.unique-color-dark {
-  background-color: #1c2331 !important
-}
-
 .special-color {
   background-color: #37474f !important
 }
@@ -14416,10 +14412,9 @@ a.btn:not([href]):not([tabindex]):hover {
   .double-nav .button-collapse {
     display: block;
     position: relative;
-    font-size: 1.3rem;
+    font-size: 1.1rem;
     margin-right: 10px;
     margin-left: 10px;
-    color: #fff;
   }
 }
 

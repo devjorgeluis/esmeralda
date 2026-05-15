@@ -863,3 +863,13 @@ section .swiper-button-prev i, section .swiper-button-next i {
     background-color: transparent;
     height: auto;
 }
+
+.page-footer {
+    background-color: #111415;
+}
+
+.page-footer h6 {
+    border-bottom: 1px solid #e8aa26;
+    padding-bottom: 10px;
+    margin: 0 auto;
+}
