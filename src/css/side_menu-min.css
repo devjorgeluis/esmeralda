@@ -183,14 +183,6 @@ body {
     letter-spacing: 0
 }
 
-.modal-dialog-centered {
-    min-height: calc(80vh)
-}
-
-.modal-dialog-centered::before {
-    height: calc(80vh)
-}
-
 .btn-danger {
     background-color: #292d3d !important;
     color: #fff;
@@ -702,10 +694,6 @@ label[for="RegisterPassportTypeOther"],
     left: 0 !important
 }
 
-.font-size-custom i {
-    font-size: 1.3rem !important
-}
-
 .btn-history-support.btn-floating {
     width: 25px;
     height: 25px;
@@ -802,6 +790,10 @@ label[for="RegisterPassportTypeOther"],
     color: yellow
 }
 
+.modal-content .modal-body .btn {
+    background-color: rgb(41, 45, 61) !important;
+}
+
 .modal-dialog-scrollable .modal-content {
     overflow: inherit !important
 }
@@ -854,20 +846,6 @@ label[for="RegisterPassportTypeOther"],
 .text-muted {
     color: #555 !important;
     display: none
-}
-
-.font-size-custom,
-.font-size-custom input,
-.font-size-custom label,
-.font-size-custom textarea {
-    font-size: .8rem !important
-}
-
-.font-size-custom2,
-.font-size-custom2 input,
-.font-size-custom2 label,
-.font-size-custom2 textarea {
-    font-size: .7rem !important
 }
 
 .dropdown-content {

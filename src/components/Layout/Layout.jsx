@@ -7,6 +7,7 @@ import { useFooter } from "./FooterContext";
 import { callApi } from "../../utils/Utils";
 import Header from "./Header";
 import Footer from "./Footer";
+import LoginModal from "../Modal/LoginModal";
 import SupportModal from "../Modal/SupportModal";
 import MyProfileModal from "../Modal/MyProfileModal";
 import MyProfileHistoryModal from "../Modal/MyProfileHistoryModal";
@@ -26,6 +27,7 @@ const Layout = () => {
     const [supportEmail, setSupportEmail] = useState("");
     const [supportParent, setSupportParent] = useState("");
     const [isSlotsOnly, setIsSlotsOnly] = useState("");
+    const [showLoginModal, setShowLoginModal] = useState(false);
     const [showMyProfileModal, setShowMyProfileModal] = useState(false);
     const [showMyProfileHistoryModal, setShowMyProfileHistoryModal] = useState(false);
     const [showMyProfileTransactionModal, setShowMyProfileTransactionModal] = useState(false);
@@ -109,7 +111,7 @@ const Layout = () => {
     };
 
     const handleLoginClick = () => {
-        navigate("/login");
+        setShowLoginModal(true);
     };
 
     const openSupportModal = (parentOnly = false) => {
@@ -132,6 +134,12 @@ const Layout = () => {
             }
         }, null);
     };
+
+    const handleLoginSuccess = (balance) => {
+        const parsed = balance ? parseFloat(balance) : 0;
+        setUserBalance(Number.isFinite(parsed) ? parsed : 0);
+    };
+
 
     const handleMyProfileClick = () => {
         setShowMyProfileModal(true);
@@ -164,6 +172,14 @@ const Layout = () => {
             >
                 <>             
                     <FullDivLoading show={showFullDivLoading} />
+                    {showLoginModal && (
+                        <LoginModal
+                            isMobile={isMobile}
+                            isOpen={showLoginModal}
+                            onClose={() => setShowLoginModal(false)}
+                            onLoginSuccess={handleLoginSuccess}
+                        />
+                    )}
                     {showMyProfileModal && (
                         <MyProfileModal
                             isMobile={isMobile}
@@ -201,7 +217,7 @@ const Layout = () => {
                         />
                     }
                     {/* Sidebar is rendered inside Header; no duplicate here. */}
-                    <Outlet context={{ isSlotsOnly, isLogin, isMobile }} />
+                    <Outlet context={{ isSlotsOnly, isLogin, isMobile, handleLoginClick }} />
                     {!isSportsPage && !isLoginPage && !hideFooter && <Footer isLogin={isLogin} isSlotsOnly={isSlotsOnly} /> }
                     <SupportModal
                         isOpen={showSupportModal}

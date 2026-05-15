@@ -49,7 +49,7 @@ const LiveCasino = () => {
 
   const refGameModal = useRef();
   const location = useLocation();
-  const { isSlotsOnly, isLogin, isMobile } = useOutletContext();
+  const { isSlotsOnly, isLogin, isMobile, handleLoginClick } = useOutletContext();
   const searchRef = useRef(null);
   const navigate = useNavigate();
 
@@ -338,10 +338,6 @@ const LiveCasino = () => {
         fetchContent(firstCategory, firstCategory.id, firstCategory.table_name, 0, true);
       }
     }
-  };
-
-  const handleLoginClick = () => {
-    navigate("/login");
   };
 
   const search = (e) => {

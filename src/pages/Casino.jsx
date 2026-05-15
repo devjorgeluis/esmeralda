@@ -56,7 +56,7 @@ const Casino = () => {
   const [isLoadingGames, setIsLoadingGames] = useState(false);
   const refGameModal = useRef();
   const location = useLocation();
-  const { isSlotsOnly, isMobile } = useOutletContext();
+  const { isSlotsOnly, isMobile, handleLoginClick } = useOutletContext();
   const lastLoadedTagRef = useRef("");
   const pendingCategoryFetchesRef = useRef(0);
   const searchRef = useRef(null);
@@ -502,10 +502,6 @@ const Casino = () => {
         );
       }
     }
-  };
-
-  const handleLoginClick = () => {
-    navigate("/login");
   };
 
   const search = (e) => {

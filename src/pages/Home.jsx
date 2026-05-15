@@ -27,7 +27,7 @@ const Home = () => {
   const refGameModal = useRef();
   const pendingPageRef = useRef(new Set());
   const lastProcessedPageRef = useRef({ page: null, ts: 0 });
-  const { isSlotsOnly, isLogin, isMobile } = useOutletContext();
+  const { isSlotsOnly, isLogin, isMobile, handleLoginClick } = useOutletContext();
   const location = useLocation();
   const navigate = useNavigate();
 
@@ -84,10 +84,6 @@ const Home = () => {
       setTopLiveCasino(result.top_livecasino);
       contextData.slots_only = result && result.slots_only;
     }
-  };
-
-  const handleLoginClick = () => {
-    navigate("/login");
   };
 
   const launchGame = (game, type, launcher) => {
