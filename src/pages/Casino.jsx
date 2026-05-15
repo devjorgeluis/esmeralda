@@ -4,7 +4,7 @@ import { AppContext } from "../AppContext";
 import { LayoutContext } from "../components/Layout/LayoutContext";
 import { NavigationContext } from "../components/Layout/NavigationContext";
 import { callApi } from "../utils/Utils";
-import HotGameSlideshow from "../components/Home/HotGameSlideshow";
+import CasinoGameSlideshow from "../components/Home/CasinoGameSlideshow";
 import GameCard from "/src/components/GameCard";
 import GameModal from "../components/Modal/GameModal";
 import CategoryContainer from "../components/CategoryContainer";
@@ -635,7 +635,7 @@ const Casino = () => {
             </div>
           )}
 
-          <div className="col-12" id="games_container">
+          <div id="games_container">
             {selectedProvider || isSingleCategoryView ? (
               <>
                 {
@@ -663,7 +663,6 @@ const Casino = () => {
                     )
                   )
                 }
-pppppppppppppppppppppppp
                 {(isExplicitSingleCategoryView || selectedProvider) &&
                   games.length > 0 && (
                     <div className="text-center">
@@ -702,7 +701,6 @@ pppppppppppppppppppppppp
                         )
                       )
                     }
-ssssssssssssssssssssss
                     {games.length > 0 && (
                       <div className="text-center">
                         <button className="load-more" onClick={loadMoreGames}>
@@ -712,12 +710,12 @@ ssssssssssssssssssssss
                     )}
                   </>
                 ) : (
-                  <div className="games_slide">
+                  <div className="container">
                     {firstFiveCategoriesGames.map((entry, catIndex) => {
                       if (!entry || !entry.games) return null;
 
                       return (
-                        <HotGameSlideshow
+                        <CasinoGameSlideshow
                           key={entry?.category?.id || catIndex}
                           games={entry.games}
                           name={entry?.category?.name}

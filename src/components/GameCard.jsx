@@ -24,7 +24,7 @@ const GameCard = (props) => {
     };
 
     return (
-        <div className="col-4 col-sm-3 col-md-2 col-xl-2 d-inline-block view overlay zoom game-item" onClick={handleGameClick}>
+        <div className="view overlay zoom game-item" onClick={handleGameClick}>
             <div className="heart-in-game">
                 <i className="fas fa-heart color-uncheck fa-lg"></i>
             </div>

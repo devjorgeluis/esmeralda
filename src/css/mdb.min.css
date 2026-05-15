@@ -2359,7 +2359,13 @@ a.text-light:hover {
 .view img,
 .view video {
   position: relative;
-  display: block
+  display: block;
+}
+
+#games_container .view img {
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 8px;
 }
 
 .view video.video-intro {

@@ -77,14 +77,6 @@ const Layout = () => {
         };
     }, []);
 
-    useEffect(() => {
-        if (!isHomePage) {
-            document.body.classList.add("white-skin");
-        } else {
-            document.body.classList.remove("white-skin");
-        }
-    }, [isHomePage]);
-
     const getStatus = () => {
         callApi(contextData, "GET", "/get-status", callbackGetStatus, null);
     };
