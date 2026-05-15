@@ -3,9 +3,13 @@ import { Swiper, SwiperSlide } from 'swiper/react';
 import { Autoplay } from 'swiper/modules';
 import 'swiper/css';
 import 'swiper/css/navigation';
-import ImgHeaderLogo from "/src/assets/img/header_logo_pts.png";
-import ImgBanner1 from "/src/assets/img/banner1.jpg";
-import ImgBanner2 from "/src/assets/img/banner2.jpg";
+
+import ImgBanner1 from "/src/assets/img/banner1.png";
+import ImgBanner2 from "/src/assets/img/banner2.webp";
+import ImgBanner3 from "/src/assets/img/banner3.webp";
+import ImgBanner4 from "/src/assets/img/banner4.png";
+import ImgBanner5 from "/src/assets/img/banner5.webp";
+import ImgBanner6 from "/src/assets/img/banner6.webp";
 
 const Slideshow = () => {
   const swiperRef = useRef(null);
@@ -13,20 +17,12 @@ const Slideshow = () => {
 
   const slides = [
     { id: 0, image: ImgBanner1 },
-    { id: 1, image: ImgBanner2 }
+    { id: 1, image: ImgBanner2 },
+    { id: 2, image: ImgBanner3 },
+    { id: 3, image: ImgBanner4 },
+    { id: 4, image: ImgBanner5 },
+    { id: 5, image: ImgBanner6 },
   ];
-
-  const handleNext = () => {
-    if (swiperRef.current) {
-      swiperRef.current.swiper.slideNext();
-    }
-  };
-
-  const handlePrev = () => {
-    if (swiperRef.current) {
-      swiperRef.current.swiper.slidePrev();
-    }
-  };
 
   const handleSlideChange = (swiper) => {
     setCurrentSlide(swiper.realIndex);
@@ -65,27 +61,10 @@ const Slideshow = () => {
                   title={`Banner ${slide.id + 1}`}
                   loading="lazy"
                 />
-                <div className="mask">
-                  <div className="container flex-center text-center">
-                    <div className="row mt-5">
-                      <div className="col-md-12 col-xl-12 mx-auto wow fadeIn cursor-pointer link-item">
-                        <img className="img-fluid wow fadeInDown" data-wow-delay="0.8s" src={ImgHeaderLogo} />
-                      </div>
-                    </div>
-                  </div>
-                </div>
               </div>
             </SwiperSlide>
           ))}
         </Swiper>
-
-        <a className="carousel-control-prev" onClick={handlePrev}>
-          <span className="carousel-control-prev-icon" aria-hidden="true"></span>
-        </a>
-
-        <a className="carousel-control-next" onClick={handleNext}>
-          <span className="carousel-control-next-icon" aria-hidden="true"></span>
-        </a>
 
         <ol className="carousel-indicators">
           {slides.map((slide, index) => (

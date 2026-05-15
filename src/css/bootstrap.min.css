@@ -6879,6 +6879,7 @@ a.close.disabled {
     padding-left: 0;
     margin-right: 15%;
     margin-left: 15%;
+    margin-bottom: 0;
     list-style: none
 }
 
